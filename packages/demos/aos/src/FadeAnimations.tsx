@@ -1,10 +1,10 @@
-import { useEffect, useRef } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import { useEffect, useRef } from 'react';
 
 const animations = ['fade', 'fade-up', 'fade-down', 'zoom-in', 'flip-up'] as const;
 
-export default function FadeAnimations() {
+export default function FadeAnimations () {
   const initRef = useRef(false);
   useEffect(() => {
     if (initRef.current) return;

@@ -1,9 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
-import lottie from 'lottie-web';
 import type { AnimationItem } from 'lottie-web';
+import lottie from 'lottie-web';
+import { useEffect, useRef, useState } from 'react';
 import animationData from '../assets/demo.json';
 
-export default function Controls() {
+export default function Controls () {
   const containerRef = useRef<HTMLDivElement>(null);
   const animRef = useRef<AnimationItem | null>(null);
   const [playing, setPlaying] = useState(true);

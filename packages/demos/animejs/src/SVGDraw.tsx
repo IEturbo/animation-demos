@@ -1,7 +1,7 @@
-import { useEffect } from 'react';
 import anime from 'animejs';
+import { useEffect } from 'react';
 
-export default function SVGDraw() {
+export default function SVGDraw () {
   useEffect(() => {
     anime({
       targets: '.svg-path',

@@ -1,7 +1,7 @@
-import { useRef } from 'react';
 import anime from 'animejs';
+import { useRef } from 'react';
 
-export default function BasicAnimation() {
+export default function BasicAnimation () {
   const boxRef = useRef<HTMLDivElement>(null);
   const play = () => {
     anime({

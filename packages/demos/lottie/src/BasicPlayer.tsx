@@ -1,8 +1,8 @@
-import { useEffect, useRef } from 'react';
 import lottie from 'lottie-web';
+import { useEffect, useRef } from 'react';
 import animationData from '../assets/demo.json';
 
-export default function BasicPlayer() {
+export default function BasicPlayer () {
   const containerRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!containerRef.current) return;

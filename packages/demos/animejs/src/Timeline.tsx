@@ -1,7 +1,7 @@
-import { useRef } from 'react';
 import anime from 'animejs';
+import { useRef } from 'react';
 
-export default function Timeline() {
+export default function Timeline () {
   const a = useRef<HTMLDivElement>(null);
   const b = useRef<HTMLDivElement>(null);
   const c = useRef<HTMLDivElement>(null);

@@ -1,5 +1,5 @@
-import { mkdirSync, writeFileSync, existsSync } from 'fs';
-import { join, dirname } from 'path';
+import { existsSync, mkdirSync, writeFileSync } from 'fs';
+import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -41,7 +41,7 @@ if (existsSync(pkgDir)) {
 }
 
 // Project encoding rule: UTF-8 no BOM + CRLF line endings.
-function writeCrlf(filePath: string, content: string): void {
+function writeCrlf (filePath: string, content: string): void {
   const crlf = content.replace(/\r?\n/g, '\r\n');
   writeFileSync(filePath, crlf, { encoding: 'utf8' });
 }

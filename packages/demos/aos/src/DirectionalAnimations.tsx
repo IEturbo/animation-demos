@@ -1,6 +1,6 @@
-import { useEffect, useRef } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import { useEffect, useRef } from 'react';
 
 const dirs = [
   'fade-right',
@@ -11,7 +11,7 @@ const dirs = [
   'zoom-in-left',
 ] as const;
 
-export default function DirectionalAnimations() {
+export default function DirectionalAnimations () {
   const initRef = useRef(false);
   useEffect(() => {
     if (initRef.current) return;

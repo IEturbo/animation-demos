@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from 'react';
-import lottie from 'lottie-web';
 import type { AnimationItem } from 'lottie-web';
+import lottie from 'lottie-web';
+import { useEffect, useRef, useState } from 'react';
 import demoAnimation from '../assets/demo.json';
 
 interface AnimItem {
@@ -25,7 +25,7 @@ const SOURCES: AnimItem[] = [
   },
 ];
 
-export default function DynamicLoad() {
+export default function DynamicLoad () {
   const containerRef = useRef<HTMLDivElement>(null);
   const animRef = useRef<AnimationItem | null>(null);
   const [current, setCurrent] = useState('demo');

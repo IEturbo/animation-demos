@@ -1,7 +1,7 @@
 import { DemoModule } from '@shared';
-import FadeAnimations from './src/FadeAnimations';
-import DirectionalAnimations from './src/DirectionalAnimations';
 import CustomAnimations from './src/CustomAnimations';
+import DirectionalAnimations from './src/DirectionalAnimations';
+import FadeAnimations from './src/FadeAnimations';
 
 const module: DemoModule = {
   library: 'AOS',
