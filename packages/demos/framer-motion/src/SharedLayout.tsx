@@ -11,32 +11,33 @@ export default function SharedLayout () {
   return (
     <LayoutGroup>
       <div style={{ display: 'flex', gap: 12 }}>
-        {items.map((item) => (
-          <motion.div
-            key={item.id}
-            layoutId={`box-${item.id}`}
-            onClick={() =>
-              setSelected(selected === item.id ? null : item.id)
-            }
-            style={{
-              width: 60,
-              height: 60,
-              background: item.color,
-              borderRadius: 8,
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: '#fff',
-            }}
-          >
-            {item.label}
-          </motion.div>
-        ))}
+        {items.map((item) =>
+          selected === item.id ? null : (
+            <motion.div
+              key={item.id}
+              layoutId={`box-${item.id}`}
+              onClick={() => setSelected(item.id)}
+              style={{
+                width: 60,
+                height: 60,
+                background: item.color,
+                borderRadius: 8,
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#fff',
+              }}
+            >
+              {item.label}
+            </motion.div>
+          ),
+        )}
       </div>
       {selected !== null && (
         <motion.div
           layoutId={`box-${selected}`}
+          onClick={() => setSelected(null)}
           style={{
             marginTop: 16,
             padding: 24,
@@ -45,9 +46,10 @@ export default function SharedLayout () {
             color: '#fff',
             width: '100%',
             maxWidth: 300,
+            cursor: 'pointer',
           }}
         >
-          展开内容 {items[selected].label}
+          展开内容 {items[selected].label}（点击收起）
         </motion.div>
       )}
     </LayoutGroup>

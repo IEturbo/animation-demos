@@ -1,6 +1,7 @@
 import gsap from 'gsap';
 import { Flip } from 'gsap/Flip';
 import { useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 
 gsap.registerPlugin(Flip);
 
@@ -9,7 +10,9 @@ export default function FlipDemo () {
   const containerRef = useRef<HTMLDivElement>(null);
   const toggle = () => {
     const state = Flip.getState('.flip-item');
-    setGrid(!grid);
+    // Flush React state synchronously so the DOM reflects the new layout
+    // before Flip.from() measures the "after" positions.
+    flushSync(() => setGrid(!grid));
     Flip.from(state, {
       duration: 0.6,
       ease: 'power2.inOut',
