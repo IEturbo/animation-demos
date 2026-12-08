@@ -4,6 +4,7 @@ import framerMotion from '@demos/framer-motion';
 import gsap from '@demos/gsap';
 import lottie from '@demos/lottie';
 import reactSpring from '@demos/react-spring';
+import reactTransitionGroup from '@demos/react-transition-group';
 import { DemoModule } from '@shared';
 
 export const allModules: DemoModule[] = [
@@ -13,4 +14,5 @@ export const allModules: DemoModule[] = [
   lottie,
   aos,
   reactSpring,
+  reactTransitionGroup,
 ];
