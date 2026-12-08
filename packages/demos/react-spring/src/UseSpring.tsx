@@ -3,27 +3,29 @@ import { useEffect, useState } from 'react';
 
 export default function UseSpring () {
   const [playing, setPlaying] = useState(true);
+  // react-spring v9's `SpringRef.start()` returns `AsyncResult[]` (one per
+  // controller), NOT a Promise. Awaiting that array resolves on the very next
+  // microtask (arrays are not thenable), so a `while (await api.start(...))`
+  // loop spins synchronously and freezes the main thread. The idiomatic way
+  // to loop an animation is the built-in `loop: { reverse: true }` prop,
+  // which the Controller schedules internally.
   const [styles, api] = useSpring(() => ({
-    x: 0,
-    rotate: '0deg',
+    from: { x: 0, rotate: '0deg' },
+    to: { x: 240, rotate: '360deg' },
     config: { duration: 1200 },
+    loop: { reverse: true },
   }));
 
   useEffect(() => {
-    if (!playing) return;
-    let cancelled = false;
-    (async () => {
-      while (!cancelled) {
-        await api.start({ x: 240, rotate: '360deg' });
-        if (cancelled) break;
-        await api.start({ x: 0, rotate: '0deg' });
-      }
-    })();
+    if (playing) api.resume();
+    else api.pause();
+  }, [api, playing]);
+
+  useEffect(() => {
     return () => {
-      cancelled = true;
       api.stop();
     };
-  }, [api, playing]);
+  }, [api]);
 
   return (
     <div>
