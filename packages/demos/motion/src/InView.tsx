@@ -11,6 +11,7 @@ export default function InView () {
     const root = containerRef.current;
     const targets = root.querySelectorAll('.mt-inview-item');
     const unsubscribes: Array<() => void> = [];
+    const ctrlMap = new Map<Element, ReturnType<typeof animate>>();
     targets.forEach((el) => {
       // Reset to hidden so scrolling back re-triggers the entrance.
       (el as HTMLElement).style.opacity = '0';
@@ -18,15 +19,20 @@ export default function InView () {
       const unsub = inView(
         el as Element,
         (entry) => {
-          animate(
-            entry.target,
+          const target = entry.target as Element;
+          // Stop any prior in-flight animate on the same target to avoid
+          // stacking when the user scrolls back and forth rapidly.
+          ctrlMap.get(target)?.stop();
+          const ctrl = animate(
+            target,
             { opacity: 1, x: 0 },
             { duration: 0.55, ease: 'easeOut' },
           );
+          ctrlMap.set(target, ctrl);
           // Return an exit handler so leaving view resets for replay.
-          return ({ target }) => {
-            (target as HTMLElement).style.opacity = '0';
-            (target as HTMLElement).style.transform = 'translateX(-24px)';
+          return ({ target: exitTarget }) => {
+            (exitTarget as HTMLElement).style.opacity = '0';
+            (exitTarget as HTMLElement).style.transform = 'translateX(-24px)';
           };
         },
         { root, amount: 0.6 },
@@ -35,6 +41,8 @@ export default function InView () {
     });
     return () => {
       unsubscribes.forEach((fn) => fn());
+      ctrlMap.forEach((c) => c.stop());
+      ctrlMap.clear();
     };
   }, []);
 

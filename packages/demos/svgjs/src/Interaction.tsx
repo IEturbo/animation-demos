@@ -24,6 +24,9 @@ export default function Interaction () {
     rect.on('mouseout', hoverRectOut);
 
     return () => {
+      // Stop the shared timeline first so any in-flight runner and its
+      // `.after()` callback are cancelled before the DOM nodes are removed.
+      draw.timeline().stop();
       circle.off('click', clickCircle);
       rect.off('mouseover', hoverRectIn);
       rect.off('mouseout', hoverRectOut);
