@@ -7,6 +7,7 @@ import lottie from '@demos/lottie';
 import motion from '@demos/motion';
 import reactSpring from '@demos/react-spring';
 import reactTransitionGroup from '@demos/react-transition-group';
+import svgjs from '@demos/svgjs';
 import { DemoModule } from '@shared';
 
 export const allModules: DemoModule[] = [
@@ -19,4 +20,5 @@ export const allModules: DemoModule[] = [
   reactTransitionGroup,
   motion,
   animateCss,
+  svgjs,
 ];

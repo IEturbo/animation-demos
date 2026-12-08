@@ -237,6 +237,31 @@ importers:
         specifier: ^5.4.0
         version: 5.9.3
 
+  packages/demos/svgjs:
+    dependencies:
+      '@shared':
+        specifier: workspace:*
+        version: link:../../shared
+      '@svgdotjs/svg.js':
+        specifier: ^3.2.4
+        version: 3.2.8
+    devDependencies:
+      '@types/react':
+        specifier: ^18.2.0
+        version: 18.3.32
+      '@types/react-dom':
+        specifier: ^18.2.0
+        version: 18.3.7(@types/react@18.3.32)
+      react:
+        specifier: ^18.2.0
+        version: 18.3.1
+      react-dom:
+        specifier: ^18.2.0
+        version: 18.3.1(react@18.3.1)
+      typescript:
+        specifier: ^5.4.0
+        version: 5.9.3
+
   packages/shared:
     dependencies:
       prism-react-renderer:
@@ -883,6 +908,9 @@ packages:
     resolution: {integrity: sha512-ejNOwS5znjb+RDwxFUs5TEbegNKJKdjOIshIdfkrOwCFnbkANohWViT/7b3FNNimvaW13eevzrzFZrmBJ2IPIg==}
     cpu: [x64]
     os: [win32]
+
+  '@svgdotjs/svg.js@3.2.8':
+    resolution: {integrity: sha512-NUdbI/7FDdqGpzKmqr09IQoy9MUcrAC/3bC8gLgXi6OfJuyri450zMLvJekFUhuq3iN5gpdPjoSoStNl9Eijfg==}
 
   '@types/animejs@3.1.13':
     resolution: {integrity: sha512-yWg9l1z7CAv/TKpty4/vupEh24jDGUZXv4r26StRkpUPQm04ztJaftgpto8vwdFs8SiTq6XfaPKCSI+wjzNMvQ==}
@@ -1599,6 +1627,8 @@ snapshots:
 
   '@rollup/rollup-win32-x64-msvc@4.70.0':
     optional: true
+
+  '@svgdotjs/svg.js@3.2.8': {}
 
   '@types/animejs@3.1.13': {}
 
