@@ -4,7 +4,7 @@ interface Props {
   children: ReactNode;
 }
 
-export default function PreviewPanel({ children }: Props) {
+export default function PreviewPanel ({ children }: Props) {
   return (
     <div
       style={{

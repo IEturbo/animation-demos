@@ -1,8 +1,8 @@
-import { useParams, useNavigate } from 'react-router-dom';
-import { allModules } from '../registry';
+import { useNavigate, useParams } from 'react-router-dom';
 import { categories } from '../categories';
+import { allModules } from '../registry';
 
-export default function Category() {
+export default function Category () {
   const { category } = useParams<{ category: string }>();
   const navigate = useNavigate();
   const libs = allModules.filter((m) => m.category === category);
@@ -23,8 +23,8 @@ export default function Category() {
       >
         {libs.map((lib) => (
           <div
-            key={lib.library}
-            onClick={() => navigate(`/library/${lib.library}`)}
+            key={lib.slug}
+            onClick={() => navigate(`/library/${lib.slug}`)}
             style={{
               padding: 16,
               border: '1px solid var(--border)',

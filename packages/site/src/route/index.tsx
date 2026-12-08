@@ -1,9 +1,9 @@
 import { createHashRouter, Navigate } from 'react-router-dom';
 import App from '../App';
-import Home from '../pages/Home';
 import Category from '../pages/Category';
-import Library from '../pages/Library';
 import DemoView from '../pages/DemoView';
+import Home from '../pages/Home';
+import Library from '../pages/Library';
 
 export const router = createHashRouter([
   {

@@ -1,15 +1,16 @@
-import { Outlet } from 'react-router-dom';
-import { useLocation, useNavigate } from 'react-router-dom';
 import { CategorySidebar } from '@shared';
+import { Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { categories } from './categories';
 import { allModules } from './registry';
 
-export default function App() {
+export default function App () {
   const navigate = useNavigate();
   const location = useLocation();
   const path = location.pathname;
-  const activeLibrary = path.match(/\/library\/([^/]+)/)?.[1];
-  const activeDemo = path.match(/\/library\/[^/]+\/([^/]+)/)?.[1];
+  const rawLib = path.match(/\/library\/([^/]+)/)?.[1];
+  const rawDemo = path.match(/\/library\/[^/]+\/([^/]+)/)?.[1];
+  const activeLibrary = rawLib ? decodeURIComponent(rawLib) : undefined;
+  const activeDemo = rawDemo ? decodeURIComponent(rawDemo) : undefined;
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', height: '100vh' }}>

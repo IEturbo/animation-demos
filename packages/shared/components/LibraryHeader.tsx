@@ -4,7 +4,7 @@ interface Props {
   module: DemoModule;
 }
 
-export default function LibraryHeader({ module }: Props) {
+export default function LibraryHeader ({ module }: Props) {
   return (
     <div
       style={{

@@ -5,7 +5,7 @@ interface Props {
   onClick: () => void;
 }
 
-export default function DemoCard({ demo, onClick }: Props) {
+export default function DemoCard ({ demo, onClick }: Props) {
   return (
     <div
       onClick={onClick}

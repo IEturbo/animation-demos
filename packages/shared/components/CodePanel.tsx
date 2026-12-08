@@ -5,7 +5,7 @@ interface Props {
   language?: string;
 }
 
-export default function CodePanel({ code, language = 'tsx' }: Props) {
+export default function CodePanel ({ code, language = 'tsx' }: Props) {
   return (
     <div
       style={{

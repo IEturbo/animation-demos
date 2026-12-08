@@ -8,7 +8,7 @@ interface Props {
   language?: string;
 }
 
-export default function DemoLayout({ preview, code, language }: Props) {
+export default function DemoLayout ({ preview, code, language }: Props) {
   return (
     <div style={{ display: 'flex', height: '100%', position: 'relative' }}>
       <div style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column' }}>

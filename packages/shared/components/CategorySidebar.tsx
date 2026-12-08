@@ -1,4 +1,4 @@
-import { DemoModule, CategoryDef } from '../types';
+import { CategoryDef, DemoModule } from '../types';
 
 interface Props {
   modules: DemoModule[];
@@ -8,7 +8,7 @@ interface Props {
   onNavigate: (path: string) => void;
 }
 
-export default function CategorySidebar({
+export default function CategorySidebar ({
   modules,
   categories,
   activeLibrary,
@@ -45,32 +45,32 @@ export default function CategorySidebar({
               {cat.label}
             </div>
             {catModules.map((mod) => (
-              <div key={mod.library}>
+              <div key={mod.slug}>
                 <div
-                  onClick={() => onNavigate(`/library/${mod.library}`)}
+                  onClick={() => onNavigate(`/library/${mod.slug}`)}
                   style={{
                     padding: '6px 16px 6px 24px',
                     cursor: 'pointer',
                     fontSize: 14,
                     color:
-                      activeLibrary === mod.library
+                      activeLibrary === mod.slug
                         ? 'var(--primary)'
                         : 'var(--text)',
-                    fontWeight: activeLibrary === mod.library ? 600 : 400,
+                    fontWeight: activeLibrary === mod.slug ? 600 : 400,
                     background:
-                      activeLibrary === mod.library
+                      activeLibrary === mod.slug
                         ? 'rgba(37,99,235,0.06)'
                         : 'transparent',
                   }}
                 >
                   {mod.library}
                 </div>
-                {activeLibrary === mod.library &&
+                {activeLibrary === mod.slug &&
                   mod.demos.map((demo) => (
                     <div
                       key={demo.id}
                       onClick={() =>
-                        onNavigate(`/library/${mod.library}/${demo.id}`)
+                        onNavigate(`/library/${mod.slug}/${demo.id}`)
                       }
                       style={{
                         padding: '4px 16px 4px 40px',

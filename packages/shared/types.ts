@@ -12,7 +12,10 @@ export interface DemoDef {
 }
 
 export interface DemoModule {
+  /** Display name shown in UI, may contain spaces and punctuation (e.g. "Framer Motion", "Anime.js"). */
   library: string;
+  /** URL/path slug matching the demo package directory name (e.g. "framer-motion", "animejs"). */
+  slug: string;
   category: CategoryKey;
   description: string;
   docsUrl: string;

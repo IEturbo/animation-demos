@@ -1,8 +1,8 @@
 import { useNavigate } from 'react-router-dom';
-import { allModules } from '../registry';
 import { categories } from '../categories';
+import { allModules } from '../registry';
 
-export default function Home() {
+export default function Home () {
   const navigate = useNavigate();
   return (
     <div style={{ padding: 32 }}>

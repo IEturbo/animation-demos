@@ -1,11 +1,11 @@
-import { useParams, useNavigate } from 'react-router-dom';
-import { LibraryHeader, DemoCard } from '@shared';
+import { DemoCard, LibraryHeader } from '@shared';
+import { useNavigate, useParams } from 'react-router-dom';
 import { allModules } from '../registry';
 
 export default function Library() {
   const { library } = useParams<{ library: string }>();
   const navigate = useNavigate();
-  const mod = allModules.find((m) => m.library === library);
+  const mod = allModules.find((m) => m.slug === library);
 
   if (!mod) return <div style={{ padding: 24 }}>未找到该库</div>;
 
