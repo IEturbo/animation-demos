@@ -3,6 +3,7 @@ import aos from '@demos/aos';
 import framerMotion from '@demos/framer-motion';
 import gsap from '@demos/gsap';
 import lottie from '@demos/lottie';
+import reactSpring from '@demos/react-spring';
 import { DemoModule } from '@shared';
 
 export const allModules: DemoModule[] = [
@@ -11,4 +12,5 @@ export const allModules: DemoModule[] = [
   animejs,
   lottie,
   aos,
+  reactSpring,
 ];
