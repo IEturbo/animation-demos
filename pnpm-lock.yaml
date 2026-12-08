@@ -37,6 +37,28 @@ importers:
         specifier: ^5.4.0
         version: 5.9.3
 
+  packages/demos/gsap:
+    dependencies:
+      '@shared':
+        specifier: workspace:*
+        version: link:../../shared
+      gsap:
+        specifier: ^3.12
+        version: 3.15.1
+    devDependencies:
+      '@types/react':
+        specifier: ^18.2.0
+        version: 18.3.32
+      react:
+        specifier: ^18.2.0
+        version: 18.3.1
+      react-dom:
+        specifier: ^18.2.0
+        version: 18.3.1(react@18.3.1)
+      typescript:
+        specifier: ^5.4.0
+        version: 5.9.3
+
   packages/shared:
     dependencies:
       prism-react-renderer:
@@ -64,6 +86,9 @@ importers:
       '@demos/framer-motion':
         specifier: workspace:*
         version: link:../demos/framer-motion
+      '@demos/gsap':
+        specifier: workspace:*
+        version: link:../demos/gsap
       '@shared':
         specifier: workspace:*
         version: link:../shared
@@ -748,6 +773,9 @@ packages:
     resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==}
     engines: {node: '>=6.9.0'}
 
+  gsap@3.15.1:
+    resolution: {integrity: sha512-63yjWRFWj3QRP1UOuD8kcidCcy3nxb1mMRpwHr/xJRvPfm9GtWOXFAYUiL0ro1fgPq2nY53LR+98pAgy9BumBg==}
+
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
@@ -1397,6 +1425,8 @@ snapshots:
     optional: true
 
   gensync@1.0.0-beta.2: {}
+
+  gsap@3.15.1: {}
 
   js-tokens@4.0.0: {}
 

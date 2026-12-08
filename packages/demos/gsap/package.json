@@ -1,0 +1,16 @@
+{
+  "name": "@demos/gsap",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "gsap": "^3.12",
+    "@shared": "workspace:*"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}
