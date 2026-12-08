@@ -1,3 +1,4 @@
+import animateCss from '@demos/animate-css';
 import animejs from '@demos/animejs';
 import aos from '@demos/aos';
 import framerMotion from '@demos/framer-motion';
@@ -17,4 +18,5 @@ export const allModules: DemoModule[] = [
   reactSpring,
   reactTransitionGroup,
   motion,
+  animateCss,
 ];
