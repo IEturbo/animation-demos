@@ -1,7 +1,7 @@
-import { motion, LayoutGroup } from 'framer-motion';
+import { LayoutGroup, motion } from 'framer-motion';
 import { useState } from 'react';
 
-export default function SharedLayout() {
+export default function SharedLayout () {
   const [selected, setSelected] = useState<number | null>(null);
   const items = [
     { id: 0, color: '#ef4444', label: 'A' },

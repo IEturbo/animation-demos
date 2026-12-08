@@ -1,7 +1,7 @@
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 import { useState } from 'react';
 
-export default function FadeIn() {
+export default function FadeIn () {
   const [show, setShow] = useState(true);
   return (
     <div>

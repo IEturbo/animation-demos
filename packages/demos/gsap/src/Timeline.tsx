@@ -1,7 +1,7 @@
-import { useRef } from 'react';
 import gsap from 'gsap';
+import { useRef } from 'react';
 
-export default function Timeline() {
+export default function Timeline () {
   const el1 = useRef<HTMLDivElement>(null);
   const el2 = useRef<HTMLDivElement>(null);
   const el3 = useRef<HTMLDivElement>(null);

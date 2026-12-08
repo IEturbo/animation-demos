@@ -1,9 +1,9 @@
 import { DemoModule } from '@shared';
 import FadeIn from './src/FadeIn';
-import Layout from './src/Layout';
 import Gestures from './src/Gestures';
-import Stagger from './src/Stagger';
+import Layout from './src/Layout';
 import SharedLayout from './src/SharedLayout';
+import Stagger from './src/Stagger';
 
 const module: DemoModule = {
   library: 'Framer Motion',

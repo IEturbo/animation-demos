@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 const items = ['苹果', '香蕉', '樱桃', '葡萄', '西瓜'];
 
-export default function Stagger() {
+export default function Stagger () {
   const container = {
     hidden: { opacity: 0 },
     show: { opacity: 1, transition: { staggerChildren: 0.12 } },

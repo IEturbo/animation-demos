@@ -2,7 +2,7 @@ import { DemoCard, LibraryHeader } from '@shared';
 import { useNavigate, useParams } from 'react-router-dom';
 import { allModules } from '../registry';
 
-export default function Library() {
+export default function Library () {
   const { library } = useParams<{ library: string }>();
   const navigate = useNavigate();
   const mod = allModules.find((m) => m.slug === library);

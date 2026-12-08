@@ -1,0 +1,17 @@
+{
+  "name": "@demos/animejs",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "animejs": "^3.2.2",
+    "@shared": "workspace:*"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "@types/animejs": "^3.1",
+    "typescript": "^5.4.0"
+  }
+}

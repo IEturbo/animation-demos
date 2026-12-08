@@ -10,7 +10,7 @@ const modules = import.meta.glob(
  * @param slug - The `DemoModule.slug` value, must match the demo package directory name (e.g. "framer-motion", "animejs").
  * @param demoFile - The `DemoDef.id` value, matching the demo component's filename without extension (e.g. "FadeIn", "BasicTween").
  */
-export function getDemoSource(slug: string, demoFile: string): string {
+export function getDemoSource (slug: string, demoFile: string): string {
   const key = Object.keys(modules).find(
     (k) => k.includes(`/demos/${slug}/`) && k.endsWith(`/${demoFile}.tsx`),
   );

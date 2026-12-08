@@ -1,9 +1,9 @@
 import { DemoModule } from '@shared';
 import BasicTween from './src/BasicTween';
-import Timeline from './src/Timeline';
-import ScrollTriggerDemo from './src/ScrollTrigger';
 import FlipDemo from './src/Flip';
+import ScrollTriggerDemo from './src/ScrollTrigger';
 import Stagger from './src/Stagger';
+import Timeline from './src/Timeline';
 
 const module: DemoModule = {
   library: 'GSAP',

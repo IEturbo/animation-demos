@@ -1,10 +1,10 @@
-import { useState, useRef } from 'react';
 import gsap from 'gsap';
 import { Flip } from 'gsap/Flip';
+import { useRef, useState } from 'react';
 
 gsap.registerPlugin(Flip);
 
-export default function FlipDemo() {
+export default function FlipDemo () {
   const [grid, setGrid] = useState(true);
   const containerRef = useRef<HTMLDivElement>(null);
   const toggle = () => {

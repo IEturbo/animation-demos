@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 
-export default function Gestures() {
+export default function Gestures () {
   return (
     <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
       <motion.div

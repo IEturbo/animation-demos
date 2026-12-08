@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { allModules } from '../registry';
 import { getDemoSource } from '../utils/getDemoSource';
 
-export default function DemoView() {
+export default function DemoView () {
   const { library, demoId } = useParams<{ library: string; demoId: string }>();
   const mod = allModules.find((m) => m.slug === library);
   const demo = mod?.demos.find((d) => d.id === demoId);

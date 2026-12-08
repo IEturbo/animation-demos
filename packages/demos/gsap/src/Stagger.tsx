@@ -1,7 +1,7 @@
-import { useRef } from 'react';
 import gsap from 'gsap';
+import { useRef } from 'react';
 
-export default function Stagger() {
+export default function Stagger () {
   const gridRef = useRef<HTMLDivElement>(null);
   const play = () => {
     gsap.fromTo(

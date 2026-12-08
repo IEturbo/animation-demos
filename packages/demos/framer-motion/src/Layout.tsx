@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useState } from 'react';
 
-export default function Layout() {
+export default function Layout () {
   const [big, setBig] = useState(false);
   return (
     <div>

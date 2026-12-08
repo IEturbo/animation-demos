@@ -1,7 +1,7 @@
-import { useRef } from 'react';
 import gsap from 'gsap';
+import { useRef } from 'react';
 
-export default function BasicTween() {
+export default function BasicTween () {
   const boxRef = useRef<HTMLDivElement>(null);
   return (
     <div>
