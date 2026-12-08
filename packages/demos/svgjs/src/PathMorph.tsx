@@ -21,7 +21,10 @@ export default function PathMorph () {
     const runner = path.animate(1600).attr('d', PATH_B).loop(0, true);
 
     return () => {
-      runner.timeline().stop();
+      // loop(0, true) never finishes so the timeline stays attached, but
+      // optional-chain defensively (see Draw.tsx for the null-after-finish
+      // case this guards against).
+      runner.timeline()?.stop();
       draw.remove();
     };
   }, []);

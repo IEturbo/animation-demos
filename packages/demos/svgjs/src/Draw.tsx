@@ -23,7 +23,11 @@ export default function Draw () {
       .size(80, 40);
 
     return () => {
-      runner.timeline().stop();
+      // A one-shot Runner's timeline is set to null by svg.js once the
+      // animation finishes (Timeline.unschedule calls runner.timeline(null)),
+      // so runner.timeline() can be null here even though the .d.ts types it
+      // as non-nullable. Optional-chain: skip stop when already finished.
+      runner.timeline()?.stop();
       draw.remove();
     };
   }, []);
