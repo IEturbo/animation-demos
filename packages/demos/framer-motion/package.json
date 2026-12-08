@@ -1,0 +1,16 @@
+{
+  "name": "@demos/framer-motion",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "framer-motion": "^11.0.0",
+    "@shared": "workspace:*"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}
