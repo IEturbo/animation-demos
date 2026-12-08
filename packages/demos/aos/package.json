@@ -1,0 +1,17 @@
+{
+  "name": "@demos/aos",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "aos": "^2.3.4",
+    "@shared": "workspace:*"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "@types/aos": "^3.0",
+    "typescript": "^5.4.0"
+  }
+}
