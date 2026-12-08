@@ -84,6 +84,28 @@ importers:
         specifier: ^5.4.0
         version: 5.9.3
 
+  packages/demos/lottie:
+    dependencies:
+      '@shared':
+        specifier: workspace:*
+        version: link:../../shared
+      lottie-web:
+        specifier: ^5.12.2
+        version: 5.13.0
+    devDependencies:
+      '@types/react':
+        specifier: ^18.2.0
+        version: 18.3.32
+      react:
+        specifier: ^18.2.0
+        version: 18.3.1
+      react-dom:
+        specifier: ^18.2.0
+        version: 18.3.1(react@18.3.1)
+      typescript:
+        specifier: ^5.4.0
+        version: 5.9.3
+
   packages/shared:
     dependencies:
       prism-react-renderer:
@@ -117,6 +139,9 @@ importers:
       '@demos/gsap':
         specifier: workspace:*
         version: link:../demos/gsap
+      '@demos/lottie':
+        specifier: workspace:*
+        version: link:../demos/lottie
       '@shared':
         specifier: workspace:*
         version: link:../shared
@@ -827,6 +852,9 @@ packages:
     resolution: {integrity: sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q==}
     hasBin: true
 
+  lottie-web@5.13.0:
+    resolution: {integrity: sha512-+gfBXl6sxXMPe8tKQm7qzLnUy5DUPJPKIyRHwtpCpyUEYjHYRJC/5gjUvdkuO2c3JllrPtHXH5UJJK8LRYl5yQ==}
+
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
@@ -1475,6 +1503,8 @@ snapshots:
   loose-envify@1.4.0:
     dependencies:
       js-tokens: 4.0.0
+
+  lottie-web@5.13.0: {}
 
   lru-cache@5.1.1:
     dependencies:

@@ -1,0 +1,16 @@
+{
+  "name": "@demos/lottie",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "lottie-web": "^5.12.2",
+    "@shared": "workspace:*"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -15,6 +15,7 @@
     "@demos/framer-motion": "workspace:*",
     "@demos/gsap": "workspace:*",
     "@demos/animejs": "workspace:*",
+    "@demos/lottie": "workspace:*",
     "prism-react-renderer": "^2.3.1"
   },
   "devDependencies": {
